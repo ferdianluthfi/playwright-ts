@@ -1,0 +1,95 @@
+{
+  "validSearches": [
+    {
+      "id": "search-001",
+      "origin": "Jakarta",
+      "destination": "Bali",
+      "date": "2026-02-15",
+      "description": "Popular domestic route"
+    },
+    {
+      "id": "search-002",
+      "origin": "Singapore",
+      "destination": "Tokyo",
+      "date": "2026-03-20",
+      "description": "International route"
+    },
+    {
+      "id": "search-003",
+      "origin": "Surabaya",
+      "destination": "Makassar",
+      "date": "2026-02-28",
+      "description": "Secondary city route"
+    },
+    {
+      "id": "search-004",
+      "origin": "Bandung",
+      "destination": "Yogyakarta",
+      "date": "2026-04-10",
+      "description": "Java island route"
+    },
+    {
+      "id": "search-005",
+      "origin": "Medan",
+      "destination": "Jakarta",
+      "date": "2026-05-01",
+      "description": "Long domestic route"
+    }
+  ],
+  "invalidSearches": [
+    {
+      "id": "invalid-001",
+      "origin": "",
+      "destination": "Bali",
+      "date": "2026-02-15",
+      "expectedError": "Origin is required",
+      "description": "Missing origin"
+    },
+    {
+      "id": "invalid-002",
+      "origin": "Jakarta",
+      "destination": "",
+      "date": "2026-02-15",
+      "expectedError": "Destination is required",
+      "description": "Missing destination"
+    },
+    {
+      "id": "invalid-003",
+      "origin": "Jakarta",
+      "destination": "Bali",
+      "date": "",
+      "expectedError": "Date is required",
+      "description": "Missing date"
+    },
+    {
+      "id": "invalid-004",
+      "origin": "Jakarta",
+      "destination": "Jakarta",
+      "date": "2026-02-15",
+      "expectedError": "Origin and destination cannot be the same",
+      "description": "Same origin and destination"
+    }
+  ],
+  "locations": {
+    "origins": [
+      "Jakarta",
+      "Surabaya",
+      "Bandung",
+      "Medan",
+      "Makassar",
+      "Semarang",
+      "Palembang",
+      "Denpasar"
+    ],
+    "destinations": [
+      "Bali",
+      "Yogyakarta",
+      "Lombok",
+      "Singapore",
+      "Kuala Lumpur",
+      "Bangkok",
+      "Tokyo",
+      "Hong Kong"
+    ]
+  }
+}

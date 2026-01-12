@@ -1,0 +1,50 @@
+{
+  "users": [
+    {
+      "id": "user-001",
+      "email": "testuser1@example.com",
+      "password": "TestPass123!",
+      "firstName": "John",
+      "lastName": "Doe",
+      "role": "regular"
+    },
+    {
+      "id": "user-002",
+      "email": "testuser2@example.com",
+      "password": "TestPass456!",
+      "firstName": "Jane",
+      "lastName": "Smith",
+      "role": "premium"
+    },
+    {
+      "id": "user-003",
+      "email": "admin@example.com",
+      "password": "AdminPass789!",
+      "firstName": "Admin",
+      "lastName": "User",
+      "role": "admin"
+    }
+  ],
+  "passengers": [
+    {
+      "id": "passenger-001",
+      "title": "Mr",
+      "firstName": "John",
+      "lastName": "Doe",
+      "dateOfBirth": "1990-05-15",
+      "nationality": "Indonesian",
+      "passportNumber": "A12345678",
+      "passportExpiry": "2030-05-15"
+    },
+    {
+      "id": "passenger-002",
+      "title": "Mrs",
+      "firstName": "Jane",
+      "lastName": "Doe",
+      "dateOfBirth": "1992-08-20",
+      "nationality": "Indonesian",
+      "passportNumber": "B87654321",
+      "passportExpiry": "2031-08-20"
+    }
+  ]
+}

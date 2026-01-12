@@ -1,0 +1,58 @@
+{
+  "name": "luthflight-playwright-automation",
+  "version": "1.0.0",
+  "description": "Playwright Test Automation Framework for LuthFlight - Flight Booking Application",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:ui": "npx playwright test --ui",
+    "test:debug": "npx playwright test --debug",
+    "test:smoke": "npx playwright test tests/smoke/",
+    "test:e2e": "npx playwright test tests/e2e/",
+    "test:search": "npx playwright test tests/search/",
+    "test:home": "npx playwright test tests/home/",
+    "test:visual": "npx playwright test tests/visual/",
+    "test:api": "npx playwright test tests/api/",
+    "test:performance": "npx playwright test tests/performance/",
+    "test:chromium": "npx playwright test --project=chromium",
+    "test:firefox": "npx playwright test --project=firefox",
+    "test:webkit": "npx playwright test --project=webkit",
+    "test:mobile": "npx playwright test --project=mobile-chrome --project=mobile-safari",
+    "test:parallel": "npx playwright test --workers=6",
+    "test:serial": "npx playwright test --workers=1",
+    "test:retry": "npx playwright test --retries=3",
+    "test:grep": "npx playwright test --grep",
+    "test:tag:smoke": "npx playwright test --grep @smoke",
+    "test:tag:critical": "npx playwright test --grep @critical",
+    "report": "npx playwright show-report",
+    "report:open": "npx playwright show-report playwright-report",
+    "codegen": "npx playwright codegen https://luthflight.luthfiferdian.com",
+    "trace": "npx playwright show-trace",
+    "clean": "rm -rf playwright-report test-results",
+    "clean:screenshots": "rm -rf test-results/screenshots",
+    "update:snapshots": "npx playwright test --update-snapshots",
+    "install:browsers": "npx playwright install",
+    "install:deps": "npx playwright install-deps",
+    "lint": "tsc --noEmit",
+    "ci": "npx playwright test --reporter=html,json,junit"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "automation",
+    "testing",
+    "e2e",
+    "flight-booking"
+  ],
+  "author": "Your Name",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.6"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
